@@ -2,3 +2,5 @@ Navigate to "Purchasing Codes".   Setup Codes that match the process you wish to
 
 [[images/PurchasingCodeSearch.png]]
 
+[[images/PurchasingCodes.png]]
+
