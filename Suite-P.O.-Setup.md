@@ -4,5 +4,6 @@ Navigate to "Purchasing Codes".   Create codes that match the process you wish t
 
 [[images/PurchasingCodes.png]]
 
+Items will need to have a "Vendor Item No." defined. 
 [[images/ItemVendor.png]]
 
