@@ -4,5 +4,5 @@ Navigate to "Purchasing Codes".   Create codes that match the process you wish t
 
 [[images/PurchasingCodes.png]]
 
-[[images/VendorItem.png]]
+[[images/ItemVendor.png]]
 
